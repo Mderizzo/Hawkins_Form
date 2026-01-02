@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hawkins</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700&display=swap" rel="stylesheet">
+
+</head>
+<main class="container">
+    <h1 class="big title center">Hawkins High School</h1>
+    <h2 class="title center">Modulo per il l'incontro genitori insegnanti</h2>
+    <p class="description center">La preghiamo di compilare il modulo sottostante per facilitare la pianificazione del
+        colloquio genitori-insegnanti.</p>
+
+    <form>
+        <fieldset>
+            <legend class="legend-gorgon">Informazioni Studente</legend>
+            <label for="student-name">Nome Completo: </label>
+            <input type="text" name="student-name" id="student-name" required placeholder="Es. Dustin Henderson" />
+
+            <label for="grade">Classe dello studente </label>
+            <input type="number" name="grade" id="grade" required placeholder="Es. 12a Classe" />
+        </fieldset>
+
+        <fieldset>
+            <legend>Dati del Genitore/Tutore Legale
+            </legend>
+            <label for="parent-name">Dati del Genitore/Tutore Legale:
+            </label>
+            <input type="text" name="parent-name" id="parent-name" required placeholder="Es. Claudia Henderson" />
+        </fieldset>
+
+        <fieldset>
+            <legend>Metodo di contatto preferito</legend>
+            <label class="contact-method" for="email">Email: </label>
+            <input id="email" class="contact-method-radio-btn" type="radio" name="contact-method" value="email"
+                checked />
+
+            <label class="contact-method" for="phone">Phone: </label>
+            <input id="phone" class="contact-method-radio-btn" type="radio" name="contact-method" value="phone" />
+        </fieldset>
+
+        <fieldset>
+            <legend>Note aggiuntive</legend>
+            <label for="notes">Argomenti o questioni specifiche che desideri affrontare?</label>
+            <textarea id="notes" name="notes" rows="4" cols="50"></textarea>
+        </fieldset>
+
+        <button class="submit-btn" type="submit">Invia il modulo</button>
+    </form>
+</main>
+
+<body>
+
+</body>
+
+</html>
